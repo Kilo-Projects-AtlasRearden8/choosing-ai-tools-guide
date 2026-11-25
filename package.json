@@ -1,0 +1,24 @@
+{
+  "name": "choosing-ai-tools-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual and static HTML site for choosing free AI tools: chatbots, image generators, writing aids, and coding helpers. Plain English, step by step, with a printable comparison worksheet. Published by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Asdale Dynamics, LLC",
+  "author": "Asdale Dynamics, LLC",
+  "repository": {
+    "type": "git",
+    "url": "file:///workspace/kilo-lab/choosing-ai-tools-guide"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node tests/site.test.js",
+    "lint": "node scripts/lint.js"
+  },
+  "files": [
+    "docs/",
+    "site/",
+    "LICENSE",
+    "README.md",
+    "STATUS.md"
+  ]
+}
